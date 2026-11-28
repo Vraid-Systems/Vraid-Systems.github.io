@@ -6,7 +6,7 @@
 en:
   hero_title: "We own the complexity. You own the result."
   role_title: "The Work That Comes Back No-Bid."
-  role_body: "Large vendors are built for volume. The discontinued part, the four-week data build, and the one-acre clearing job still have to get done, and those are the bids that come back empty. That is the work we take, across three work streams, under one model."
+  role_body: "Large vendors are built for volume. The discontinued part, the four-week data build, and the one-acre clearing job still have to get done. On a public bid they come back empty. On a prime's job they are the scope nobody can staff. That is the work we take, across three work streams, under one model."
   model_title: "The Vraid Model"
   model_body: "You send what came back no-bid. We price it fixed, deliver it through a vetted network, and carry the risk. You pay after you accept the result. Every stream starts small."
   table_headers: ["Parameter", "Typical Vendor", "The Vraid Model"]
@@ -16,6 +16,21 @@ en:
     - ["Small or unusual scope", "Often no-bid", "Quoted as written"]
     - ["Delivery risk", "Passed back to you", "Carried by us"]
     - ["Getting started", "Full commitment at award", "A small first order, discovery, or site"]
+  # Two ways to hire us. English only: the other languages serve direct buyers (UN and Canadian public sector),
+  # so the section renders only where hire_paths exists, the same way the "For Primes" nav link works.
+  hire_kicker: "Two ways to hire us"
+  hire_title: "Buy it direct, or hand it to us under your prime."
+  hire_paths:
+    - title: "Direct"
+      who: "Public agencies, universities, and international organizations"
+      body: "One contract with one Vraid entity, a firm-fixed price, and payment after you accept the result."
+      cta: "Send Us What Came Back No-Bid"
+      link: "direct"
+    - title: "Under your prime contract"
+      who: "Prime contractors in Colorado and Wyoming"
+      body: "One subcontract per scope, on your subcontract terms. Certificates of insurance, safety plans, submittals, and reporting are ours."
+      cta: "Send Us a Scope"
+      link: "primes"
   streams_kicker: "Work streams"
   streams_title: "One model, three markets."
   stream_label: "STREAM"
@@ -51,8 +66,8 @@ en:
   network_link: "How we work with suppliers, crews, and experts"
   cases_kicker: "Case notes"
   cases_title: "Work we have delivered."
-  case_labels: ["Buyer", "Came back no-bid", "What we did", "Result"]
-  cases_note: "Buyers are described, not named. References are available on request."
+  case_labels: ["Client", "Came back no-bid", "What we did", "Result"]
+  cases_note: "Clients are described, not named. References are available on request."
   cases:
     - - "A Wyoming school district"
       - "A brand-specific pool chlorinator, specified with no substitutes, on the district's annual custodial supplies bid. We were the only bidder on the line."
@@ -104,8 +119,8 @@ es:
   network_link: "Cómo trabajamos con proveedores, cuadrillas y expertos"
   cases_kicker: "Casos"
   cases_title: "Trabajo entregado."
-  case_labels: ["Comprador", "Quedó sin oferta", "Qué hicimos", "Resultado"]
-  cases_note: "Describimos a los compradores sin nombrarlos. Referencias disponibles a pedido."
+  case_labels: ["Cliente", "Quedó sin oferta", "Qué hicimos", "Resultado"]
+  cases_note: "Describimos a los clientes sin nombrarlos. Referencias disponibles a pedido."
   cases:
     - - "Un distrito escolar de Wyoming"
       - "Un clorador para piscinas de marca específica, sin sustitutos admitidos, en la licitación anual de suministros de limpieza del distrito. Fuimos el único oferente en esa partida."
@@ -157,8 +172,8 @@ fr:
   network_link: "Comment nous travaillons avec fournisseurs, équipes et experts"
   cases_kicker: "Études de cas"
   cases_title: "Travaux livrés."
-  case_labels: ["Acheteur", "Resté sans offre", "Ce que nous avons fait", "Résultat"]
-  cases_note: "Les acheteurs sont décrits, pas nommés. Références disponibles sur demande."
+  case_labels: ["Client", "Resté sans offre", "Ce que nous avons fait", "Résultat"]
+  cases_note: "Les clients sont décrits, pas nommés. Références disponibles sur demande."
   cases:
     - - "Un district scolaire du Wyoming"
       - "Un chlorateur de piscine de marque imposée, sans substitution possible, dans l'appel d'offres annuel de fournitures d'entretien du district. Nous étions le seul soumissionnaire sur cette ligne."
