@@ -1,12 +1,14 @@
 {%- comment -%}
   Home page, shared by every language. Copy lives in _data/home.yml.
   Section order follows one story: the role (no-bid work), the model,
-  the three streams in the same four beats, the network behind them,
-  proof, then terms and entities.
+  the two ways to hire us (direct or under a prime; English only), the three
+  streams in the same four beats, the network behind them, proof, then terms
+  and entities.
 {%- endcomment -%}
 {%- assign t = site.data.i18n[current_lang] -%}
 {%- assign h = site.data.home[current_lang] -%}
 {%- assign partners_page = site.pages | where: "ref", "partners" | where: "lang", current_lang | first -%}
+{%- assign primes_page = site.pages | where: "ref", "primes" | where: "lang", current_lang | first -%}
 {% include nav.html %}
 
 <header class="pt-32 pb-20 md:pt-48 md:pb-32 px-6 max-w-7xl mx-auto w-full relative overflow-hidden">
@@ -72,6 +74,39 @@
         </div>
     </div>
 </section>
+
+{%- if h.hire_paths and h.hire_paths.size > 0 %}
+<section class="py-24 px-6 max-w-7xl mx-auto w-full" id="hire">
+    <div class="font-mono text-xs text-steel-blue mb-4 uppercase tracking-wider">{{ h.hire_kicker }}</div>
+    <h2 class="font-heading font-semibold text-3xl md:text-4xl text-obsidian mb-12">{{ h.hire_title }}</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-ghost-gray border border-ghost-gray">
+        {%- for path in h.hire_paths %}
+        {%- if path.link == "primes" %}
+            {%- if primes_page %}{% capture path_href %}{{ primes_page.url | relative_url }}{% endcapture %}{% else %}{% assign path_href = "" %}{% endif %}
+        {%- else %}
+            {%- capture path_href %}{% include cta-href.html %}{% endcapture %}
+        {%- endif %}
+        <div class="bg-paper p-8 md:p-10 flex flex-col">
+            <div class="font-mono text-xs text-steel-blue mb-2 uppercase">0{{ forloop.index }}</div>
+            <h3 class="font-heading font-semibold text-2xl mb-2">{{ path.title }}</h3>
+            <p class="text-sm text-obsidian/60 mb-6">{{ path.who }}</p>
+            <p class="font-sans text-obsidian/80 leading-relaxed mb-8">{{ path.body }}</p>
+            {%- if path_href != "" %}
+            <a class="mt-auto self-start inline-flex items-center gap-2 text-sm font-medium text-obsidian border-b border-obsidian hover:text-steel-blue hover:border-steel-blue transition-colors"
+               href="{{ path_href | strip }}">
+                {{ path.cta }}
+                <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                     stroke-width="2" viewBox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg">
+                    <line x1="5" x2="19" y1="12" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+            </a>
+            {%- endif %}
+        </div>
+        {%- endfor %}
+    </div>
+</section>
+{%- endif %}
 
 <section class="w-full" id="industries">
     <div class="max-w-7xl mx-auto px-6 pt-24 pb-12">

@@ -3,7 +3,8 @@
   "private": true,
   "scripts": {
     "build:css": "tailwindcss -i ./assets/css/input.css -o ./assets/css/site.css --minify",
-    "watch:css": "tailwindcss -i ./assets/css/input.css -o ./assets/css/site.css --watch"
+    "watch:css": "tailwindcss -i ./assets/css/input.css -o ./assets/css/site.css --watch",
+    "build:capabilities": "google-chrome --headless --no-pdf-header-footer --print-to-pdf=assets/vraid-systems-capabilities.pdf \"file://$PWD/_capabilities/statement.html\""
   },
   "devDependencies": {
     "tailwindcss": "3.4.17"
