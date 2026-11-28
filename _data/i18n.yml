@@ -6,6 +6,8 @@ en:
   nav_terms: Terms
   nav_entities: Entities
   nav_partners: "Work With Us"
+  # Only shown where a page with ref: primes exists in that language (English today).
+  nav_primes: "For Primes"
   nav_contact: Contact
   menu: Menu
   cta: "Send Us What Came Back No-Bid"

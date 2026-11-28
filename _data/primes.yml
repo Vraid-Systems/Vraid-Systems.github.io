@@ -1,0 +1,50 @@
+# Prime contractor page copy, keyed by language. Rendered by _includes/primes.html.
+# English only for now: this page is for US prime contractors in Colorado and Wyoming.
+# Keep scopes in step with the capabilities statement (_capabilities/statement.html).
+en:
+  kicker: "For prime contractors"
+  title: "Send us the scope your crews can't staff."
+  intro: "Vraid Systems works as a subcontractor and supplier to prime contractors in Colorado and Wyoming. We take the small, awkward, paperwork-heavy scopes, deliver them through vetted local crews and suppliers under written subcontracts, and handle the paperwork on our side."
+  states: ["co", "wy"]
+  scopes_kicker: "Scopes"
+  scopes:
+    - title: "Utility wildfire support"
+      items:
+        - "Off-line scopes on utility and co-op wildfire mitigation programs: clearing, debris haul, erosion control, and site restoration."
+        - "Storm surge support and post-fire cleanup."
+        - "No energized line clearance. We stay off the lines and out of your qualified crews' way."
+    - title: "Sitework and recovery"
+      items:
+        - "Demolition, site clearing, excavation, and site stabilization."
+        - "Erosion control, restoration, and landscaping."
+        - "Wildfire and disaster debris removal."
+    - title: "Supply and systems"
+      items:
+        - "AV, network, and IT hardware, including brand-specific and hard-to-source items, shipped direct to site."
+        - "Field reporting, inspection, and notification tracking, built on platforms you already license."
+  how_kicker: "Working with us"
+  how_title: "One subcontract. The paperwork is ours."
+  how_items:
+    - "One point of contact and one written subcontract per scope."
+    - "A fixed price per scope. Small scopes are quoted as written."
+    - "Certificates of insurance, W-9s, safety plans, submittals, and daily reporting, handled by us."
+    - "Local crews in Colorado and Wyoming, working under our published partner terms."
+  partners_link: "Read our partner terms"
+  facts_kicker: "Company data"
+  facts_title: "For your prequalification file."
+  insurance_label: "Insurance"
+  insurance_value: "Commercial general liability of $1,000,000 per occurrence or claim and $2,000,000 aggregate, per entity. Certificates on request."
+  naics_label: "NAICS"
+  naics_value: "238910, 423490, 541512"
+  capabilities_label: "Capabilities statement"
+  capabilities_link: "Download the one-page PDF"
+  cta: "Send Us a Scope"
+  cta_subject: "Subcontract scope"
+  cta_body: |
+    Company:
+    Project and location:
+    Scope (or attach the bid package):
+    Bid due date:
+    Start date:
+
+  cta_note: "A bid package, a scope sheet, or a site address is enough. Opens an email with a short template."

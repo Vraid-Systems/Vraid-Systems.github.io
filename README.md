@@ -44,6 +44,16 @@ and add a home page (`<lang>.html` with `ref: home`).
 1. `bundle install && npm install`
 1. `npm run watch:css` in one terminal, `bundle exec jekyll serve` in another.
 
+## Prime contractor page and capabilities statement
+
+- `en/primes.html` (`ref: primes`) includes `_includes/primes.html`; its copy lives in `_data/primes.yml`.
+  It is English only and shows only the Colorado and Wyoming entities (`states:`). The "For Primes"
+  nav link appears only in languages that have a `ref: primes` page.
+- `assets/vraid-systems-capabilities.pdf` is built from `_capabilities/statement.html` (one page,
+  US Letter). Jekyll skips `_capabilities/`, so the source is never published. After editing it, run
+  `npm run build:capabilities` (needs Google Chrome) and commit the PDF. Keep its scopes in step with
+  `_data/primes.yml` and its identifiers with `_data/entities.yml`.
+
 ## CSS
 
 Tailwind is compiled, not loaded from the CDN. GitHub Pages does not run npm, so

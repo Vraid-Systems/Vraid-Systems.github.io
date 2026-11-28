@@ -1,0 +1,124 @@
+{%- comment -%}
+  Prime contractor page. Copy lives in _data/primes.yml. Shows only the entities
+  listed in `states` (Colorado and Wyoming), since that is where the field work runs.
+{%- endcomment -%}
+{%- assign t = site.data.i18n[current_lang] -%}
+{%- assign p = site.data.primes[current_lang] -%}
+{%- assign partners_page = site.pages | where: "ref", "partners" | where: "lang", current_lang | first -%}
+{% include nav.html %}
+
+<header class="pt-32 pb-16 md:pt-48 md:pb-24 px-6 max-w-7xl mx-auto w-full">
+    <div class="max-w-3xl fade-in-up" style="animation-delay: 0.1s;">
+        <div class="font-mono text-xs text-steel-blue mb-4 uppercase tracking-wider">{{ p.kicker }}</div>
+        <h1 class="font-heading font-semibold text-4xl md:text-6xl leading-[1.1] text-obsidian mb-8 tracking-tight">
+            {{ p.title }}
+        </h1>
+        <p class="font-sans text-lg md:text-xl text-obsidian/70 leading-relaxed font-light mb-10">{{ p.intro }}</p>
+        <a class="inline-flex items-center gap-2 bg-obsidian text-paper px-8 py-4 text-sm font-medium hover:bg-steel-blue transition-colors duration-300"
+           href="mailto:{{ site.contact }}?subject={{ p.cta_subject | url_encode | replace: '+', '%20' }}&amp;body={{ p.cta_body | url_encode | replace: '+', '%20' }}">
+            {{ p.cta }}
+            <svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                 stroke-width="2" viewBox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+                <line x1="5" x2="19" y1="12" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+        </a>
+        <p class="font-sans text-sm text-obsidian/50 mt-4">{{ p.cta_note }}</p>
+    </div>
+</header>
+
+<section class="border-y border-ghost-gray bg-white/50" id="scopes">
+    <div class="max-w-7xl mx-auto px-6 pt-16">
+        <div class="font-mono text-xs text-steel-blue uppercase tracking-wider">{{ p.scopes_kicker }}</div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 pt-8 pb-24 grid grid-cols-1 lg:grid-cols-3 gap-12">
+        {%- for s in p.scopes %}
+        <div class="flex flex-col">
+            <h2 class="font-heading font-semibold text-sm uppercase tracking-wide mb-6 text-steel-blue">{{ s.title }}</h2>
+            <ul class="space-y-4 font-sans text-obsidian/80 leading-relaxed">
+                {%- for item in s.items %}
+                <li class="pl-4 border-l-2 border-ghost-gray">{{ item }}</li>
+                {%- endfor %}
+            </ul>
+        </div>
+        {%- endfor %}
+    </div>
+</section>
+
+<section class="py-24 px-6 max-w-7xl mx-auto w-full" id="working">
+    <div class="flex flex-col md:flex-row gap-12 items-start">
+        <div class="md:w-1/3">
+            <div class="font-mono text-xs text-steel-blue mb-4 uppercase tracking-wider">{{ p.how_kicker }}</div>
+            <h2 class="font-heading font-semibold text-3xl md:text-4xl text-obsidian">{{ p.how_title }}</h2>
+        </div>
+        <div class="md:w-2/3 max-w-2xl">
+            <ul class="space-y-4 font-sans text-lg text-obsidian/80 leading-relaxed mb-8">
+                {%- for item in p.how_items %}
+                <li class="pl-4 border-l-2 border-ghost-gray">{{ item }}</li>
+                {%- endfor %}
+            </ul>
+            {%- if partners_page %}
+            <a class="inline-flex items-center gap-2 text-sm font-medium text-obsidian border-b border-obsidian hover:text-steel-blue hover:border-steel-blue transition-colors"
+               href="{{ partners_page.url | relative_url }}#crews">
+                {{ p.partners_link }}
+                <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                     stroke-width="2" viewBox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg">
+                    <line x1="5" x2="19" y1="12" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+            </a>
+            {%- endif %}
+        </div>
+    </div>
+</section>
+
+<section class="border-y border-ghost-gray bg-white/50" id="facts">
+    <div class="max-w-7xl mx-auto px-6 py-24">
+        <div class="font-mono text-xs text-steel-blue mb-4 uppercase tracking-wider">{{ p.facts_kicker }}</div>
+        <h2 class="font-heading font-semibold text-3xl md:text-4xl text-obsidian mb-12">{{ p.facts_title }}</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-ghost-gray border border-ghost-gray mb-12">
+            {%- for e in site.data.entities %}
+            {%- if p.states contains e.key %}
+            {%- assign form_key = 'form_' | append: e.form %}
+            <div class="bg-paper p-8">
+                <div class="font-mono text-xs text-steel-blue mb-2 uppercase">{{ e.jurisdiction }}</div>
+                <h3 class="font-heading font-semibold text-xl mb-1">{{ e.legal_name }}</h3>
+                <p class="text-sm text-obsidian/60 mb-6">{{ t[form_key] }} · {{ t.established }} {{ e.established }}</p>
+                <dl class="text-sm space-y-2">
+                    {%- for r in e.registry %}
+                    <div class="flex flex-col sm:flex-row sm:gap-2">
+                        <dt class="text-obsidian/60 sm:w-48 shrink-0">{{ t[r.label] }}</dt>
+                        <dd class="font-mono text-obsidian">{{ r.value }}</dd>
+                    </div>
+                    {%- endfor %}
+                    <div class="flex flex-col sm:flex-row sm:gap-2">
+                        <dt class="text-obsidian/60 sm:w-48 shrink-0">{{ t.address }}</dt>
+                        <dd class="text-obsidian">{{ e.address }}</dd>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:gap-2">
+                        <dt class="text-obsidian/60 sm:w-48 shrink-0">{{ t.phone }}</dt>
+                        <dd><a class="text-obsidian hover:text-steel-blue" href="tel:{{ e.phone | remove: '-' }}">{{ e.phone }}</a></dd>
+                    </div>
+                </dl>
+            </div>
+            {%- endif %}
+            {%- endfor %}
+        </div>
+
+        <dl class="text-sm space-y-4 max-w-3xl">
+            <div class="flex flex-col sm:flex-row sm:gap-2">
+                <dt class="text-obsidian/60 sm:w-48 shrink-0">{{ p.insurance_label }}</dt>
+                <dd class="text-obsidian">{{ p.insurance_value }}</dd>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:gap-2">
+                <dt class="text-obsidian/60 sm:w-48 shrink-0">{{ p.naics_label }}</dt>
+                <dd class="font-mono text-obsidian">{{ p.naics_value }}</dd>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:gap-2">
+                <dt class="text-obsidian/60 sm:w-48 shrink-0">{{ p.capabilities_label }}</dt>
+                <dd><a class="text-obsidian border-b border-obsidian hover:text-steel-blue hover:border-steel-blue" href="/assets/vraid-systems-capabilities.pdf">{{ p.capabilities_link }}</a></dd>
+            </div>
+        </dl>
+    </div>
+</section>
