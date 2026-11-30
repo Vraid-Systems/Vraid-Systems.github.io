@@ -87,7 +87,9 @@
                     <span>Systems</span>
                 </div>
                 <p class="font-sans text-sm text-obsidian/60">{{ site.slug[current_lang] }}</p>
-                <p class="font-sans text-sm text-obsidian/80"><a class="hover:text-steel-blue" href="mailto:{{ site.contact }}">{{ site.contact }}</a></p>
+                {%- assign footer_contact = site.contact -%}
+                {%- if page.ref == "partners" or page.ref == "primes" %}{% assign footer_contact = site.partners_contact %}{% endif %}
+                <p class="font-sans text-sm text-obsidian/80"><a class="hover:text-steel-blue" href="mailto:{{ footer_contact }}">{{ footer_contact }}</a></p>
             </div>
 
             <div class="md:text-center">
