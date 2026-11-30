@@ -32,7 +32,7 @@
                 {%- endfor %}
             </ul>
             <a class="mt-auto self-start inline-flex items-center gap-2 bg-obsidian text-paper px-6 py-3 text-sm font-medium hover:bg-steel-blue transition-colors duration-300"
-               href="mailto:{{ site.contact }}?subject={{ t[subject_key] | url_encode | replace: '+', '%20' }}">{{ t[cta_key] }}</a>
+               href="mailto:{{ site.partners_contact }}?subject={{ t[subject_key] | url_encode | replace: '+', '%20' }}">{{ t[cta_key] }}</a>
         </div>
         {%- endfor %}
     </div>

@@ -4,6 +4,9 @@ about:
   fr: "Vraid Systems travaille pour des organismes publics, des universités et des organisations internationales. Nous prenons le travail qui reste sans offre : l'article en fin de série, le système de données trop petit pour les grands intégrateurs. Vous signez un seul contrat à prix ferme, un réseau vérifié réalise le travail, et vous ne payez que ce que vous acceptez."
   ru: "Vraid Systems работает с государственными учреждениями, университетами и международными организациями. Мы берем работу, на которую никто не подал предложений: снятую с производства позицию, систему данных, слишком малую для крупных интеграторов. Вы заключаете один договор по фиксированной цене, работу выполняет проверенная сеть, а вы платите только за то, что приняли."
 contact: sales@vraidsys.com
+# Inbox for suppliers, crews, experts and prime contractors: the Work With Us and For Primes pages
+# (their buttons and the footer on those pages) and the capabilities statement.
+partners_contact: partners@vraidsys.com
 # Focal Point for the conduct and inclusion policies (conduct.html). Keep this a person, not the automated sales inbox.
 conduct_contact: trust@vraidsys.com
 description:
