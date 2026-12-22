@@ -95,7 +95,7 @@ en:
   privacy: Privacy
   conduct: Conduct and Inclusion
   rights: All rights reserved.
-  separate_companies: "Vraid Systems is a brand used by separate companies under common ownership. Each company signs in its own name and is responsible only for its own contracts and obligations."
+  separate_companies: "Vraid Systems is a brand used by separate companies under common ownership. Each company signs in its own name and is responsible only for its own contracts and obligations. Construction work is contracted and performed by independent contractors, not by a Vraid Systems company."
 
   language_name: English
   # Month names as used after a day number ("1 November 2026").
@@ -199,7 +199,7 @@ es:
   privacy: Privacidad
   conduct: Conducta e Inclusión
   rights: Todos los derechos reservados.
-  separate_companies: "Vraid Systems es una marca que utilizan empresas independientes bajo propiedad común. Cada empresa firma en su propio nombre y responde únicamente de sus propios contratos y obligaciones."
+  separate_companies: "Vraid Systems es una marca que utilizan empresas independientes bajo propiedad común. Cada empresa firma en su propio nombre y responde únicamente de sus propios contratos y obligaciones. Las obras de construcción las contratan y ejecutan contratistas independientes, no una empresa de Vraid Systems."
 
   language_name: Español
   months: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]
@@ -302,7 +302,7 @@ fr:
   privacy: Confidentialité
   conduct: Conduite et inclusion
   rights: Tous droits réservés.
-  separate_companies: "Vraid Systems est une marque utilisée par des sociétés distinctes sous contrôle commun. Chaque société signe en son propre nom et répond uniquement de ses propres contrats et obligations."
+  separate_companies: "Vraid Systems est une marque utilisée par des sociétés distinctes sous contrôle commun. Chaque société signe en son propre nom et répond uniquement de ses propres contrats et obligations. Les travaux de construction sont contractés et réalisés par des entrepreneurs indépendants, et non par une société Vraid Systems."
 
   language_name: Français
   months: [janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre]
@@ -405,7 +405,7 @@ ru:
   privacy: Конфиденциальность
   conduct: Этика и инклюзивность
   rights: Все права защищены.
-  separate_companies: "Vraid Systems это бренд, которым пользуются отдельные компании с общим владельцем. Каждая компания подписывает договоры от своего имени и отвечает только по своим договорам и обязательствам."
+  separate_companies: "Vraid Systems это бренд, которым пользуются отдельные компании с общим владельцем. Каждая компания подписывает договоры от своего имени и отвечает только по своим договорам и обязательствам. Строительные работы выполняют по собственным договорам независимые подрядчики, а не компании Vraid Systems."
 
   language_name: Русский
   # Genitive, as used after a day number ("1 ноября 2026 г.").

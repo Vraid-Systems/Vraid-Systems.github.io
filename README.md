@@ -60,6 +60,9 @@ and add a home page (`<lang>.html` with `ref: home`).
   `holds_rows` and `entity_scopes` in `_data/primes.yml`, `no_field_scope` in `_data/i18n.yml`, the crew
   terms (`crews_items`) and the capabilities statement all say this. Change them together, and only
   after the entity's insurance and operating agreement cover the new work.
+- On the home page, say who signs field work once, in the Land & Watershed Recovery card, and keep the
+  hero and "The Vraid Model" free of exceptions by writing claims that hold for every stream. The
+  formal line is `separate_companies` in `_data/i18n.yml` (footer, every page).
 - Insurance sentences name the companies they cover. Do not write "each US entity": Vraid Systems
   LLC is insured separately for its own services.
 - `assets/vraid-systems-capabilities.pdf` is built from `_capabilities/statement.html` (one page,
