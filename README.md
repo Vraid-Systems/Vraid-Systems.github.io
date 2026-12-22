@@ -52,11 +52,12 @@ and add a home page (`<lang>.html` with `ref: home`).
 - `en/primes.html` (`ref: primes`) includes `_includes/primes.html`; its copy lives in `_data/primes.yml`.
   It is English only and shows only the Colorado and Wyoming entities (`states:`). The "For Primes"
   nav link appears only in languages that have a `ref: primes` page.
-- Field scopes (demolition, clearing, excavation, debris) are signed by the Wyoming company only.
-  The Colorado company (`co`) is goods, technology and software only: its operating agreement and
-  insurance do not cover acting as contractor of record. On Colorado field work the crew or its
-  general contractor holds the contract and Vraid Systems LLC (`co_llc`) does the bid and paperwork.
-  `holds_rows` and `entity_scopes` in `_data/primes.yml`, `co_scope` in `_data/i18n.yml`, the crew
+- Field scopes (demolition, clearing, excavation, debris) are never signed by a Vraid Systems
+  company. The Colorado and Wyoming companies (`co`, `wy`) are goods, technology and software only:
+  neither is set up to act as contractor of record. The crew or its general contractor holds the
+  contract and Vraid Systems LLC (`co_llc`) does the bid and paperwork. For the same reason the site
+  preparation codes (NAICS 238910, ISIC 4312, NACE 43.12) are not listed.
+  `holds_rows` and `entity_scopes` in `_data/primes.yml`, `no_field_scope` in `_data/i18n.yml`, the crew
   terms (`crews_items`) and the capabilities statement all say this. Change them together, and only
   after the entity's insurance and operating agreement cover the new work.
 - Insurance sentences name the companies they cover. Do not write "each US entity": Vraid Systems

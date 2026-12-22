@@ -29,6 +29,7 @@
   address: "312 W 2nd St, Ste A303, Casper, WY 82601, USA"
   phone: "+1-307-217-6443"
   serves: serves_wy
+  note: no_field_scope # see the comment on the Colorado company below
 - key: mt
   legal_name: Vraid Systems Limited Company
   jurisdiction: Montana, USA
@@ -50,15 +51,15 @@
       value: "20201514582"
     - label: co_vss
       value: "VS50000000062097"
-  # Goods, technology and software only. Its operating agreement and insurance do not cover
-  # acting as contractor or subcontractor of record for construction or field work, so the
-  # site must not offer that under this entity (see `holds_rows` in _data/primes.yml).
-  note: co_scope
+  # Goods, technology and software only, like the Wyoming company. Neither is set up to act as
+  # contractor or subcontractor of record for construction or field work, so the site must not
+  # offer that under any Vraid Systems entity (see `holds_rows` in _data/primes.yml).
+  note: no_field_scope
   address: "143 Main St, Unit 9, Rollinsville, CO 80474, USA"
   phone: "+1-303-351-1041"
   serves: serves_co
 # Services only: bid preparation and advisory work, including the bid and paperwork service
-# for Colorado field crews. Not a prime or field-work entity, so keep it out of `states`
+# for field crews. Not a prime or field-work entity, so keep it out of `states`
 # in _data/primes.yml and out of the capabilities statement's company data.
 - key: co_llc
   legal_name: Vraid Systems LLC

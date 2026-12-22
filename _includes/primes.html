@@ -1,7 +1,8 @@
 {%- comment -%}
   Prime contractor page. Copy lives in _data/primes.yml. Shows only the entities
   listed in `states` (Colorado and Wyoming). `holds_rows` says who signs each kind of
-  scope: field scopes are signed by the Wyoming company only, never the Colorado one.
+  scope: field scopes are signed by the crew or its general contractor, never by a Vraid
+  Systems company.
 {%- endcomment -%}
 {%- assign t = site.data.i18n[current_lang] -%}
 {%- assign p = site.data.primes[current_lang] -%}

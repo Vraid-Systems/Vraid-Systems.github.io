@@ -1,26 +1,24 @@
 # Prime contractor page copy, keyed by language. Rendered by _includes/primes.html.
 # English only for now: this page is for US prime contractors in Colorado and Wyoming.
 # Keep scopes in step with the capabilities statement (_capabilities/statement.html).
-# Field scopes: only the Wyoming company signs them. In Colorado the crew or its general
-# contractor holds the subcontract (holds_rows); the Colorado company is supply and systems only.
+# Field scopes: no Vraid Systems company signs them. The crew or its general contractor holds the
+# subcontract (holds_rows). The Colorado and Wyoming companies are supply and systems only.
 en:
   kicker: "For prime contractors"
   title: "Send us the scope your crews can't staff."
-  intro: "Vraid Systems works with prime contractors in Colorado and Wyoming as a supplier, a subcontractor, and a bid and paperwork service for local crews. We take the small, awkward, paperwork-heavy scopes and see them delivered through vetted local crews and suppliers under written agreements."
+  intro: "Vraid Systems supplies prime contractors in Colorado and Wyoming with hardware and software, and brings them local crews for field work. We take the small, awkward, paperwork-heavy scopes. You get one written subcontract per scope and a complete paperwork package."
   states: ["co", "wy"]
   # One line per entity card on this page, keyed like `states`.
   entity_scopes:
     co: "Supply and systems scopes only. No field scopes."
-    wy: "Field, supply, and systems scopes."
+    wy: "Supply and systems scopes only. No field scopes."
   holds_kicker: "Who signs"
   holds_title: "Who holds your subcontract."
   holds_rows:
     - scope: "Supply and systems, Colorado and Wyoming"
       holder: "The Vraid Systems company for that state, listed under Company data."
-    - scope: "Field scopes in Wyoming"
-      holder: "Vraid Systems Limited Company. The crew works under our written subcontract."
-    - scope: "Field scopes in Colorado"
-      holder: "The crew or its general contractor. They sign your subcontract and provide the certificate of insurance. Vraid Systems LLC prepares their bid, submittals, pay applications, and closeout paperwork under its own agreement with them. No Vraid Systems company is the contractor on Colorado field work."
+    - scope: "Field scopes, Colorado and Wyoming"
+      holder: "The crew or its general contractor. They sign your subcontract and provide the certificate of insurance, so your contract is with the company doing the work. Vraid Systems LLC prepares their bid, submittals, pay applications, and closeout paperwork, and they pay its fee. No Vraid Systems company is the contractor on field work. You run your own prequalification and decide whom to hire."
       page_ref: llc
       link_text: "What Vraid Systems LLC does and does not do"
   scopes_kicker: "Scopes"
@@ -45,15 +43,15 @@ en:
     - "One point of contact and one written subcontract per scope."
     - "We never bid against a prime we're teamed with on the same solicitation."
     - "A fixed price per scope. Small scopes are quoted as written."
-    - "Certificates of insurance, W-9s, safety plans, submittals, and daily reporting arrive as one package. On Colorado field scopes they come from the crew or general contractor that signs your subcontract, prepared with our help."
-    - "Local crews in Colorado and Wyoming, working under our published partner terms."
+    - "Certificates of insurance, W-9s, safety plans, submittals, and daily reporting arrive as one package. On field scopes they come from the crew or general contractor that signs your subcontract, prepared with our help."
+    - "Local crews in Colorado and Wyoming from our partner network."
   partners_link: "Read our partner terms"
   facts_kicker: "Company data"
   facts_title: "For your prequalification file."
   insurance_label: "Insurance"
-  insurance_value: "Each company listed here carries commercial general liability of $1,000,000 per occurrence or claim and $2,000,000 aggregate. Certificates on request. On Colorado field scopes the certificate comes from the crew or general contractor that holds your subcontract."
+  insurance_value: "Each company listed here carries commercial general liability of $1,000,000 per occurrence or claim and $2,000,000 aggregate. Certificates on request. On field scopes the certificate comes from the crew or general contractor that holds your subcontract."
   naics_label: "NAICS"
-  naics_value: "238910, 423490, 541512"
+  naics_value: "423490, 541512"
   capabilities_label: "Capabilities statement"
   capabilities_link: "Download the one-page PDF"
   cta: "Send Us a Scope"
