@@ -65,7 +65,7 @@ en:
 
   entities_kicker: Contracting entities
   entities_title: Who you contract with.
-  entities_intro: "Vraid Systems is a group of four companies under common ownership. Each one bids in its own market and signs its own contracts."
+  entities_intro: "Vraid Systems is a group of five companies under common ownership. Each one works in its own market and signs its own contracts."
   established: Established
   address: Address
   mailing_address: Mailing address
@@ -80,10 +80,13 @@ en:
   co_sos: Colorado Secretary of State ID
   co_vss: Colorado VSS vendor code
   continued_bc: "Continued from British Columbia in 2026 (former BC no. BC1285724)."
+  llc_scope: "Services only. This company performs no construction or other physical work and sells no products. Reinstated in 2026."
+  entity_scope_link: "What this company does and does not do"
   serves_ab: "Goods, data, and software for UN agencies, international organizations, and the Canadian public sector"
   serves_wy: "Wyoming public sector and US federal, including land and watershed recovery"
   serves_mt: "Montana public sector and universities"
   serves_co: "Colorado public sector, including land and watershed recovery"
+  serves_co_llc: "Construction contractors, and owners and operators of infrastructure, land and water systems: bid preparation, estimating, measurement, reporting and proposal writing"
   bids_for: Contracts with
 
   footer_languages: Language
@@ -91,6 +94,7 @@ en:
   privacy: Privacy
   conduct: Conduct and Inclusion
   rights: All rights reserved.
+  separate_companies: "Vraid Systems is a brand used by separate companies under common ownership. Each company signs in its own name and is responsible only for its own contracts and obligations."
 
   language_name: English
   # Month names as used after a day number ("1 November 2026").
@@ -164,7 +168,7 @@ es:
 
   entities_kicker: Entidades contratantes
   entities_title: Con quién contrata.
-  entities_intro: "Vraid Systems es un grupo de cuatro empresas bajo propiedad común. Cada una licita en su propio mercado y firma sus propios contratos."
+  entities_intro: "Vraid Systems es un grupo de cinco empresas bajo propiedad común. Cada una trabaja en su propio mercado y firma sus propios contratos."
   established: Fundada
   address: Dirección
   mailing_address: Dirección postal
@@ -179,10 +183,13 @@ es:
   co_sos: ID Secretaría de Estado de Colorado
   co_vss: Código de proveedor Colorado VSS
   continued_bc: "Trasladada desde Columbia Británica en 2026 (antiguo n.º BC1285724)."
+  llc_scope: "Solo servicios. Esta empresa no ejecuta obras ni otros trabajos físicos y no vende productos. Rehabilitada en 2026."
+  entity_scope_link: "Qué hace y qué no hace esta empresa"
   serves_ab: "Bienes, datos y software para agencias de la ONU, organizaciones internacionales y el sector público de Canadá"
   serves_wy: "Sector público de Wyoming y gobierno federal de EE. UU., incluida la recuperación de suelos y cuencas"
   serves_mt: "Sector público y universidades de Montana"
   serves_co: "Sector público de Colorado, incluida la recuperación de suelos y cuencas"
+  serves_co_llc: "Contratistas de construcción, y propietarios y operadores de infraestructura, terrenos y sistemas de agua: preparación de ofertas, estimación de costos, medición, informes y redacción de propuestas"
   bids_for: Contrata con
 
   footer_languages: Idioma
@@ -190,6 +197,7 @@ es:
   privacy: Privacidad
   conduct: Conducta e Inclusión
   rights: Todos los derechos reservados.
+  separate_companies: "Vraid Systems es una marca que utilizan empresas independientes bajo propiedad común. Cada empresa firma en su propio nombre y responde únicamente de sus propios contratos y obligaciones."
 
   language_name: Español
   months: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]
@@ -262,7 +270,7 @@ fr:
 
   entities_kicker: Entités contractantes
   entities_title: Avec qui vous contractez.
-  entities_intro: "Vraid Systems est un groupe de quatre sociétés sous contrôle commun. Chacune soumissionne sur son propre marché et signe ses propres contrats."
+  entities_intro: "Vraid Systems est un groupe de cinq sociétés sous contrôle commun. Chacune travaille sur son propre marché et signe ses propres contrats."
   established: Fondée en
   address: Adresse
   mailing_address: Adresse postale
@@ -277,10 +285,13 @@ fr:
   co_sos: ID du Secrétaire d'État du Colorado
   co_vss: Code fournisseur Colorado VSS
   continued_bc: "Prorogée depuis la Colombie-Britannique en 2026 (ancien n° BC1285724)."
+  llc_scope: "Services uniquement. Cette société n'exécute aucun chantier ni autre travail physique et ne vend aucun produit. Rétablie en 2026."
+  entity_scope_link: "Ce que fait et ne fait pas cette société"
   serves_ab: "Biens, données et logiciels pour les agences des Nations Unies, les organisations internationales et le secteur public canadien"
   serves_wy: "Secteur public du Wyoming et administration fédérale américaine, y compris la restauration des terres et des bassins versants"
   serves_mt: "Secteur public et universités du Montana"
   serves_co: "Secteur public du Colorado, y compris la restauration des terres et des bassins versants"
+  serves_co_llc: "Entrepreneurs en construction, et propriétaires et exploitants d'infrastructures, de terrains et de réseaux d'eau : préparation d'offres, estimation, mesures, rapports et rédaction de propositions"
   bids_for: Contracte avec
 
   footer_languages: Langue
@@ -288,6 +299,7 @@ fr:
   privacy: Confidentialité
   conduct: Conduite et inclusion
   rights: Tous droits réservés.
+  separate_companies: "Vraid Systems est une marque utilisée par des sociétés distinctes sous contrôle commun. Chaque société signe en son propre nom et répond uniquement de ses propres contrats et obligations."
 
   language_name: Français
   months: [janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre]
@@ -360,7 +372,7 @@ ru:
 
   entities_kicker: Юридические лица
   entities_title: С кем вы заключаете договор.
-  entities_intro: "Vraid Systems это группа из четырех компаний с общим владельцем. Каждая участвует в закупках на своем рынке и подписывает собственные договоры."
+  entities_intro: "Vraid Systems это группа из пяти компаний с общим владельцем. Каждая работает на своем рынке и подписывает собственные договоры."
   established: Основана
   address: Адрес
   mailing_address: Почтовый адрес
@@ -375,10 +387,13 @@ ru:
   co_sos: ID Госсекретаря Колорадо
   co_vss: Код поставщика Colorado VSS
   continued_bc: "Перерегистрирована из Британской Колумбии в 2026 году (прежний номер BC1285724)."
+  llc_scope: "Только услуги. Эта компания не выполняет строительных и иных физических работ и не продает товары. Восстановлена в 2026 году."
+  entity_scope_link: "Что эта компания делает и чего не делает"
   serves_ab: "Товары, данные и ПО для агентств ООН, международных организаций и государственного сектора Канады"
   serves_wy: "Государственный сектор Вайоминга и федеральные закупки США, включая восстановление земель и водосборов"
   serves_mt: "Государственный сектор и университеты Монтаны"
   serves_co: "Государственный сектор Колорадо, включая восстановление земель и водосборов"
+  serves_co_llc: "Строительные подрядчики, а также владельцы и операторы инфраструктуры, земельных участков и водных систем: подготовка заявок, сметные расчеты, измерения, отчеты и подготовка предложений"
   bids_for: Заказчики
 
   footer_languages: Язык
@@ -386,6 +401,7 @@ ru:
   privacy: Конфиденциальность
   conduct: Этика и инклюзивность
   rights: Все права защищены.
+  separate_companies: "Vraid Systems это бренд, которым пользуются отдельные компании с общим владельцем. Каждая компания подписывает договоры от своего имени и отвечает только по своим договорам и обязательствам."
 
   language_name: Русский
   # Genitive, as used after a day number ("1 ноября 2026 г.").

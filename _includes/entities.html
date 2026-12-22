@@ -7,7 +7,10 @@
     <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-ghost-gray border border-ghost-gray">
         {% for e in site.data.entities %}
         {% assign form_key = 'form_' | append: e.form %}
-        <div class="bg-paper p-8">
+        {%- comment -%} An odd last card spans both columns, so the grid never shows an empty cell. {%- endcomment -%}
+        {% assign card_span = '' %}
+        {% if forloop.last %}{% assign odd_count = forloop.length | modulo: 2 %}{% if odd_count == 1 %}{% assign card_span = ' md:col-span-2' %}{% endif %}{% endif %}
+        <div class="bg-paper p-8{{ card_span }}">
             <div class="font-mono text-xs text-steel-blue mb-2 uppercase">{{ e.jurisdiction }}</div>
             <h3 class="font-heading font-semibold text-xl mb-1">{{ e.legal_name }}</h3>
             <p class="text-sm text-obsidian/60 mb-6">{{ t[form_key] }} · {{ t.established }} {{ e.established }}</p>
@@ -34,6 +37,14 @@
             </dl>
             {% if e.note %}
             <p class="text-xs text-obsidian/50 mt-6">{{ t[e.note] }}</p>
+            {% endif %}
+            {%- comment -%} Optional page about this entity (`page_ref`). Falls back to the source language. {%- endcomment -%}
+            {% if e.page_ref %}
+            {% assign scope_page = site.pages | where: "ref", e.page_ref | where: "lang", current_lang | first %}
+            {% unless scope_page %}{% assign scope_page = site.pages | where: "ref", e.page_ref | where: "lang", site.languages[0] | first %}{% endunless %}
+            {% if scope_page %}
+            <p class="text-sm mt-4"><a class="underline hover:text-steel-blue" href="{{ scope_page.url | relative_url }}">{{ t.entity_scope_link }}</a></p>
+            {% endif %}
             {% endif %}
         </div>
         {% endfor %}

@@ -14,6 +14,9 @@
 - `_data/i18n.yml`: shared UI strings (nav, CTA, buyer terms, partner terms, entity labels, month names) per language.
 - `_data/entities.yml`: contracting entities shown on the site and in the JSON-LD.
   Only public-record identifiers go here. Never add EINs, insurance policy numbers, or bank details.
+  An entity may set `page_ref` to the `ref` of a page about it; its card then links to that page.
+  Vraid Systems LLC (`co_llc`) is services only: it has its own page (`en/vraid-systems-llc.md`,
+  `ref: llc`), and it stays out of `states` in `_data/primes.yml` and out of the capabilities statement.
 - `_includes/`: home, partners, nav, terms, and entity sections shared by all languages.
 
 ## Languages and translations

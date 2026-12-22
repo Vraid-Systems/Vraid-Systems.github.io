@@ -53,3 +53,18 @@
   address: "143 Main St, Unit 9, Rollinsville, CO 80474, USA"
   phone: "+1-303-351-1041"
   serves: serves_co
+# Services only: bid preparation and advisory work. Not a prime or field-work entity,
+# so keep it out of `states` in _data/primes.yml and out of the capabilities statement.
+- key: co_llc
+  legal_name: Vraid Systems LLC
+  jurisdiction: Colorado, USA
+  form: llc
+  established: 2020
+  registry:
+    - label: co_sos
+      value: "20201514588"
+  note: llc_scope
+  address: "143 Main St, Unit 9, Rollinsville, CO 80474, USA"
+  phone: "+1-970-272-1261"
+  serves: serves_co_llc
+  page_ref: llc
