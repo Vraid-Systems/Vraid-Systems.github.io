@@ -27,6 +27,8 @@ Every engagement is under a written agreement signed by the client before work s
 
 Vraid Systems LLC is a separate company from the other companies that use the Vraid Systems name. It signs its own agreements and keeps its own accounts and records. The goods, software, and land and watershed recovery work described elsewhere on this site are contracted by the other companies listed under [Entities](/#entities), not by Vraid Systems LLC.
 
+On field work in Colorado, the contractor is the crew or its general contractor. Vraid Systems LLC prepares their bids and paperwork under its own agreement with them and is not a party to the construction contract. No Vraid Systems company is the contractor on Colorado field work.
+
 ## Contact
 
 Vraid Systems LLC, 143 Main St, Unit 9, Rollinsville, CO 80474, USA. Phone: [+1-970-272-1261](tel:+19702721261).

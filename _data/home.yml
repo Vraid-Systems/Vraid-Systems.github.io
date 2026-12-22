@@ -28,7 +28,7 @@ en:
       link: "direct"
     - title: "Under your prime contract"
       who: "Prime contractors in Colorado and Wyoming"
-      body: "One subcontract per scope, on your subcontract terms. Certificates of insurance, safety plans, submittals, and reporting are ours. We never bid against a prime we're teamed with on the same solicitation."
+      body: "One subcontract per scope, on your subcontract terms, with submittals and reporting handled by us. On Colorado field scopes the crew or its general contractor signs your subcontract and provides the certificate of insurance. We never bid against a prime we're teamed with on the same solicitation."
       cta: "Send Us a Scope"
       link: "primes"
   streams_kicker: "Work streams"
@@ -54,14 +54,14 @@ en:
       image: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1000&auto=format&fit=crop"
       beats:
         - "Demolition, site clearing, and wildfire and disaster debris removal too small for large contractors and too paperwork-heavy for local crews."
-        - "We hold the contract and manage the schedule, submittals, safety plan, and reporting."
-        - "Vetted local crews in Colorado and Wyoming, working under written subcontracts."
+        - "In Wyoming we hold the contract and manage the schedule, submittals, safety plan, and reporting. In Colorado the crew or its general contractor holds the contract, and we prepare the bid, submittals, and pay applications for them."
+        - "Vetted local crews in Colorado and Wyoming, working under written agreements."
         - "One site at a fixed price."
   streams_note: ""
   network_kicker: "How it works"
   network_title: "One contract with us. A vetted network behind it."
   network_body:
-    - "Every work stream runs the same way. You contract with one Vraid entity and get one fixed price and one point of accountability. Behind that contract are specialty suppliers, local field crews, and independent experts, each working under written terms."
+    - "Every work stream runs the same way. You contract with one Vraid entity and get one fixed price and one point of accountability. Behind that contract are specialty suppliers, local field crews, and independent experts, each working under written terms. The exception is field work in Colorado, where the crew or its general contractor holds the contract and we handle the bid and the paperwork."
     - "Most firms keep those terms private. We publish them, because the people doing the work should know how they get paid before they say yes, and because a network that gets paid on time is one that shows up."
   network_link: "How we work with suppliers, crews, and experts"
   cases_kicker: "Case notes"
@@ -110,7 +110,7 @@ es:
         - "Construimos sobre las plataformas que usted ya tiene licenciadas cuando es posible y documentamos todo para que usted lo conserve."
         - "Nuestros ingenieros, junto con especialistas independientes en el país cuando el trabajo lo requiere."
         - "Un diagnóstico de tarifa fija y luego un piloto antes de cualquier despliegue."
-  streams_note: "En Colorado y Wyoming, nuestras entidades de EE. UU. también gestionan obras de recuperación de suelos y cuencas: demolición, desbroce de terrenos y retiro de escombros."
+  streams_note: "En Wyoming, nuestra entidad de EE. UU. también gestiona obras de recuperación de suelos y cuencas: demolición, desbroce de terrenos y retiro de escombros. En Colorado, la cuadrilla o su contratista general firma esos contratos y nosotros preparamos la oferta y la documentación."
   network_kicker: "Cómo funciona"
   network_title: "Un solo contrato con nosotros. Una red verificada detrás."
   network_body:
@@ -163,7 +163,7 @@ fr:
         - "Nous construisons sur les plateformes dont vous détenez déjà les licences lorsque c'est possible, et documentons tout pour que vous le conserviez."
         - "Nos ingénieurs, accompagnés de spécialistes indépendants dans le pays lorsque le travail l'exige."
         - "Un cadrage à prix fixe, puis un pilote avant tout déploiement."
-  streams_note: "Au Colorado et au Wyoming, nos entités américaines gèrent aussi des travaux de restauration des terres et des bassins versants : démolition, défrichement de terrains et enlèvement de débris."
+  streams_note: "Au Wyoming, notre entité américaine gère aussi des travaux de restauration des terres et des bassins versants : démolition, défrichement de terrains et enlèvement de débris. Au Colorado, l'équipe ou son entrepreneur général porte ces contrats et nous préparons l'offre et les documents."
   network_kicker: "Notre fonctionnement"
   network_title: "Un seul contrat avec nous. Un réseau vérifié derrière."
   network_body:
@@ -216,7 +216,7 @@ ru:
         - "По возможности строим на платформах, на которые у вас уже есть лицензии, и документируем все, что остается у вас."
         - "Наши инженеры и, где нужно, независимые местные специалисты."
         - "Диагностика по фиксированной цене, затем пилот до полного внедрения."
-  streams_note: "В Колорадо и Вайоминге наши американские юрлица также ведут работы по восстановлению земель и водосборов: снос, расчистка участков и вывоз завалов."
+  streams_note: "В Вайоминге наше американское юрлицо также ведет работы по восстановлению земель и водосборов: снос, расчистка участков и вывоз завалов. В Колорадо такие договоры заключает бригада или ее генеральный подрядчик, а мы готовим заявку и документы."
   network_kicker: "Как это работает"
   network_title: "Один договор с нами. Проверенная сеть за ним."
   network_body:

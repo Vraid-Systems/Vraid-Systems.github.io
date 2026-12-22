@@ -32,14 +32,14 @@ en:
     - "Land and watershed recovery is billed as the contract provides, usually monthly progress payments for work in place, with any retainage released at final acceptance."
     - "We accept ACH/EFT and wire transfer. Cheques go to the mailing address of the contracting entity below."
     - "US entities invoice in USD. Vraid Systems Limited (Alberta) invoices in CAD or USD, and in other major currencies for UN and international buyers. Canadian invoices include GST where it applies."
-    - "Each US entity carries commercial general liability insurance of $1,000,000 per occurrence or claim and $2,000,000 aggregate. W-9s, certificates of insurance, and your vendor forms are available on request."
+    - "Vraid Systems Limited (Colorado) and Vraid Systems Limited Company (Wyoming and Montana) each carry commercial general liability insurance of $1,000,000 per occurrence or claim and $2,000,000 aggregate. W-9s, certificates of insurance, and your vendor forms are available on request."
   terms_partners_title: "Suppliers, crews, and experts"
-  terms_partners_body: "We publish how we pay the people who do the work: purchase orders for suppliers, written subcontracts for field crews, and day rates for independent experts."
+  terms_partners_body: "We publish how we pay the people who do the work: purchase orders for suppliers, written agreements for field crews, and day rates for independent experts."
   terms_partners_link: "Read our partner terms"
 
   partners_kicker: "Partners"
   partners_title: "Work with us."
-  partners_intro: "Vraid holds the contract and carries the risk. The work is done by specialty suppliers, local field crews, and independent experts. These are our terms for each of you, in writing, before you say yes."
+  partners_intro: "On most work Vraid holds the contract and carries the risk, and the work is done by specialty suppliers, local field crews, and independent experts. Colorado field work is different: the crew or its general contractor holds the contract, and we do the bid and the paperwork. These are our terms for each of you, in writing, before you say yes."
   supply_title: "Suppliers"
   supply_items:
     - "We send a written purchase order with the part number, quantity, ship-to address, and required date. The PO is the whole agreement."
@@ -50,8 +50,9 @@ en:
   supply_subject: "Supplier line card"
   crews_title: "Field crews"
   crews_items:
-    - "We find the public jobs, write the bid, hold the prime contract, and handle submittals, reporting, and pay applications. You do the field work."
-    - "Every job runs under a written subcontract, not a purchase order. It sets the scope, insurance, and payment timing before you start."
+    - "We find the jobs, write the bid, and handle submittals, reporting, and pay applications. You do the field work."
+    - "In Wyoming, Vraid Systems Limited Company holds the prime contract and you work under a written subcontract that sets the scope, insurance, and payment timing before you start."
+    - "In Colorado, you or your general contractor hold the contract and sign everything that goes out under your name. Vraid Systems LLC works for you as your bid and paperwork service, under a written agreement and a fee agreed before the bid goes in."
     - "We work in Colorado and Wyoming today, on demolition, site clearing, and debris removal."
   crews_cta: "Introduce your crew"
   crews_subject: "Field crew introduction"
@@ -80,12 +81,13 @@ en:
   co_sos: Colorado Secretary of State ID
   co_vss: Colorado VSS vendor code
   continued_bc: "Continued from British Columbia in 2026 (former BC no. BC1285724)."
+  co_scope: "Goods, technology, and software only. No construction or other field work is contracted through this company."
   llc_scope: "Services only. This company performs no construction or other physical work and sells no products. Reinstated in 2026."
   entity_scope_link: "What this company does and does not do"
   serves_ab: "Goods, data, and software for UN agencies, international organizations, and the Canadian public sector"
   serves_wy: "Wyoming public sector and US federal, including land and watershed recovery"
   serves_mt: "Montana public sector and universities"
-  serves_co: "Colorado public sector, including land and watershed recovery"
+  serves_co: "Colorado public sector: goods, technology, and software"
   serves_co_llc: "Construction contractors, and owners and operators of infrastructure, land and water systems: bid preparation, estimating, measurement, reporting and proposal writing"
   bids_for: Contracts with
 
@@ -135,14 +137,14 @@ es:
     - "La recuperación de suelos y cuencas se factura según el contrato, normalmente con pagos mensuales por avance de obra ejecutada, y la retención, si la hay, se libera con la aceptación final."
     - "Aceptamos transferencia ACH/EFT y transferencia bancaria internacional. Los cheques se envían a la dirección postal de la entidad contratante indicada abajo."
     - "Las entidades de EE. UU. facturan en USD. Vraid Systems Limited (Alberta) factura en CAD o USD, y en otras monedas principales para la ONU y compradores internacionales. Las facturas canadienses incluyen GST cuando corresponde."
-    - "Cada entidad de EE. UU. tiene un seguro de responsabilidad civil general de USD 1.000.000 por siniestro o reclamo y USD 2.000.000 en total. Formularios W-9, certificados de seguro y sus formularios de proveedor, a pedido."
+    - "Vraid Systems Limited (Colorado) y Vraid Systems Limited Company (Wyoming y Montana) tienen cada una un seguro de responsabilidad civil general de USD 1.000.000 por siniestro o reclamo y USD 2.000.000 en total. Formularios W-9, certificados de seguro y sus formularios de proveedor, a pedido."
   terms_partners_title: "Proveedores, cuadrillas y expertos"
-  terms_partners_body: "Publicamos cómo pagamos a quienes hacen el trabajo: órdenes de compra para proveedores, subcontratos escritos para cuadrillas y tarifas diarias para expertos independientes."
+  terms_partners_body: "Publicamos cómo pagamos a quienes hacen el trabajo: órdenes de compra para proveedores, acuerdos escritos para cuadrillas y tarifas diarias para expertos independientes."
   terms_partners_link: "Ver condiciones para socios"
 
   partners_kicker: "Socios"
   partners_title: "Trabaje con nosotros."
-  partners_intro: "Vraid firma el contrato y asume el riesgo. El trabajo lo hacen proveedores especializados, cuadrillas locales y expertos independientes. Estas son nuestras condiciones para cada uno, por escrito, antes de que acepte."
+  partners_intro: "En la mayoría de los trabajos, Vraid firma el contrato y asume el riesgo, y el trabajo lo hacen proveedores especializados, cuadrillas locales y expertos independientes. El trabajo de campo en Colorado es distinto: la cuadrilla o su contratista general firma el contrato, y nosotros preparamos la oferta y la documentación. Estas son nuestras condiciones para cada uno, por escrito, antes de que acepte."
   supply_title: "Proveedores"
   supply_items:
     - "Enviamos una orden de compra escrita con número de parte, cantidad, dirección de entrega y fecha requerida. La orden de compra es el acuerdo completo."
@@ -153,8 +155,9 @@ es:
   supply_subject: "Catálogo de proveedor"
   crews_title: "Cuadrillas de campo"
   crews_items:
-    - "Encontramos las obras públicas, preparamos la oferta, firmamos el contrato principal y nos encargamos de la documentación, los informes y las solicitudes de pago. Ustedes hacen el trabajo de campo."
-    - "Cada obra se hace con un subcontrato escrito, no con una orden de compra. Fija el alcance, los seguros y los plazos de pago antes de empezar."
+    - "Encontramos las obras, preparamos la oferta y nos encargamos de la documentación, los informes y las solicitudes de pago. Ustedes hacen el trabajo de campo."
+    - "En Wyoming, Vraid Systems Limited Company firma el contrato principal y ustedes trabajan con un subcontrato escrito que fija el alcance, los seguros y los plazos de pago antes de empezar."
+    - "En Colorado, ustedes o su contratista general firman el contrato y todo lo que sale a su nombre. Vraid Systems LLC trabaja para ustedes como servicio de ofertas y documentación, con un acuerdo escrito y un honorario pactado antes de presentar la oferta."
     - "Hoy trabajamos en Colorado y Wyoming, en demolición, desbroce de terrenos y retiro de escombros."
   crews_cta: "Presente su cuadrilla"
   crews_subject: "Presentación de cuadrilla"
@@ -183,12 +186,13 @@ es:
   co_sos: ID Secretaría de Estado de Colorado
   co_vss: Código de proveedor Colorado VSS
   continued_bc: "Trasladada desde Columbia Británica en 2026 (antiguo n.º BC1285724)."
+  co_scope: "Solo bienes, tecnología y software. Esta empresa no contrata obras ni otros trabajos de campo."
   llc_scope: "Solo servicios. Esta empresa no ejecuta obras ni otros trabajos físicos y no vende productos. Rehabilitada en 2026."
   entity_scope_link: "Qué hace y qué no hace esta empresa"
   serves_ab: "Bienes, datos y software para agencias de la ONU, organizaciones internacionales y el sector público de Canadá"
   serves_wy: "Sector público de Wyoming y gobierno federal de EE. UU., incluida la recuperación de suelos y cuencas"
   serves_mt: "Sector público y universidades de Montana"
-  serves_co: "Sector público de Colorado, incluida la recuperación de suelos y cuencas"
+  serves_co: "Sector público de Colorado: bienes, tecnología y software"
   serves_co_llc: "Contratistas de construcción, y propietarios y operadores de infraestructura, terrenos y sistemas de agua: preparación de ofertas, estimación de costos, medición, informes y redacción de propuestas"
   bids_for: Contrata con
 
@@ -237,14 +241,14 @@ fr:
     - "La restauration des terres et des bassins versants est facturée selon le contrat, en général par situations mensuelles pour les travaux exécutés, la retenue de garantie éventuelle étant libérée à la réception définitive."
     - "Nous acceptons les paiements ACH/EFT et les virements bancaires. Les chèques sont à adresser à l'adresse postale de l'entité contractante indiquée ci-dessous."
     - "Les entités américaines facturent en USD. Vraid Systems Limited (Alberta) facture en CAD ou en USD, et dans d'autres grandes devises pour les Nations Unies et les acheteurs internationaux. Les factures canadiennes incluent la TPS lorsqu'elle s'applique."
-    - "Chaque entité américaine est couverte par une assurance responsabilité civile générale de 1 000 000 USD par sinistre ou réclamation et de 2 000 000 USD au total. Formulaires W-9, attestations d'assurance et vos formulaires fournisseur sont disponibles sur demande."
+    - "Vraid Systems Limited (Colorado) et Vraid Systems Limited Company (Wyoming et Montana) sont chacune couvertes par une assurance responsabilité civile générale de 1 000 000 USD par sinistre ou réclamation et de 2 000 000 USD au total. Formulaires W-9, attestations d'assurance et vos formulaires fournisseur sont disponibles sur demande."
   terms_partners_title: "Fournisseurs, équipes et experts"
-  terms_partners_body: "Nous publions la façon dont nous payons ceux qui font le travail : bons de commande pour les fournisseurs, contrats de sous-traitance écrits pour les équipes de terrain et tarifs journaliers pour les experts indépendants."
+  terms_partners_body: "Nous publions la façon dont nous payons ceux qui font le travail : bons de commande pour les fournisseurs, accords écrits pour les équipes de terrain et tarifs journaliers pour les experts indépendants."
   terms_partners_link: "Lire nos conditions partenaires"
 
   partners_kicker: "Partenaires"
   partners_title: "Travaillez avec nous."
-  partners_intro: "Vraid porte le contrat et assume le risque. Le travail est réalisé par des fournisseurs spécialisés, des équipes de terrain locales et des experts indépendants. Voici nos conditions pour chacun d'entre vous, par écrit, avant que vous ne disiez oui."
+  partners_intro: "Sur la plupart des travaux, Vraid porte le contrat et assume le risque, et le travail est réalisé par des fournisseurs spécialisés, des équipes de terrain locales et des experts indépendants. Les travaux de terrain au Colorado font exception : l'équipe ou son entrepreneur général porte le contrat, et nous préparons l'offre et les documents. Voici nos conditions pour chacun d'entre vous, par écrit, avant que vous ne disiez oui."
   supply_title: "Fournisseurs"
   supply_items:
     - "Nous envoyons un bon de commande écrit indiquant la référence, la quantité, l'adresse de livraison et la date requise. Le bon de commande constitue l'intégralité de l'accord."
@@ -255,8 +259,9 @@ fr:
   supply_subject: "Catalogue fournisseur"
   crews_title: "Équipes de terrain"
   crews_items:
-    - "Nous trouvons les chantiers publics, rédigeons l'offre, portons le contrat principal et gérons les soumissions, les rapports et les demandes de paiement. Vous réalisez les travaux sur le terrain."
-    - "Chaque chantier se fait sous un contrat de sous-traitance écrit, et non un bon de commande. Il fixe l'étendue des travaux, les assurances et les délais de paiement avant le démarrage."
+    - "Nous trouvons les chantiers, rédigeons l'offre et gérons les soumissions, les rapports et les demandes de paiement. Vous réalisez les travaux sur le terrain."
+    - "Au Wyoming, Vraid Systems Limited Company porte le contrat principal et vous travaillez sous un contrat de sous-traitance écrit qui fixe l'étendue des travaux, les assurances et les délais de paiement avant le démarrage."
+    - "Au Colorado, vous ou votre entrepreneur général portez le contrat et signez tout ce qui part sous votre nom. Vraid Systems LLC travaille pour vous comme service d'offres et de gestion documentaire, sous un accord écrit et pour des honoraires convenus avant le dépôt de l'offre."
     - "Nous travaillons aujourd'hui au Colorado et au Wyoming, en démolition, défrichement de terrains et enlèvement de débris."
   crews_cta: "Présentez votre équipe"
   crews_subject: "Présentation d'équipe de terrain"
@@ -285,12 +290,13 @@ fr:
   co_sos: ID du Secrétaire d'État du Colorado
   co_vss: Code fournisseur Colorado VSS
   continued_bc: "Prorogée depuis la Colombie-Britannique en 2026 (ancien n° BC1285724)."
+  co_scope: "Biens, technologies et logiciels uniquement. Cette société ne contracte aucun chantier ni autre travail de terrain."
   llc_scope: "Services uniquement. Cette société n'exécute aucun chantier ni autre travail physique et ne vend aucun produit. Rétablie en 2026."
   entity_scope_link: "Ce que fait et ne fait pas cette société"
   serves_ab: "Biens, données et logiciels pour les agences des Nations Unies, les organisations internationales et le secteur public canadien"
   serves_wy: "Secteur public du Wyoming et administration fédérale américaine, y compris la restauration des terres et des bassins versants"
   serves_mt: "Secteur public et universités du Montana"
-  serves_co: "Secteur public du Colorado, y compris la restauration des terres et des bassins versants"
+  serves_co: "Secteur public du Colorado : biens, technologies et logiciels"
   serves_co_llc: "Entrepreneurs en construction, et propriétaires et exploitants d'infrastructures, de terrains et de réseaux d'eau : préparation d'offres, estimation, mesures, rapports et rédaction de propositions"
   bids_for: Contracte avec
 
@@ -339,14 +345,14 @@ ru:
     - "Работы по восстановлению земель и водосборов оплачиваются по условиям контракта, как правило ежемесячными платежами за выполненный объем, а удержание, если оно есть, возвращается после окончательной приемки."
     - "Принимаем оплату через ACH/EFT и банковским переводом. Чеки направляются на почтовый адрес соответствующего юрлица, указанный ниже."
     - "Юрлица в США выставляют счета в долларах США. Vraid Systems Limited (Альберта) выставляет счета в канадских или американских долларах, а для ООН и международных заказчиков также в других основных валютах. В канадских счетах указывается GST, если он применяется."
-    - "Каждое юрлицо в США застраховано по общей гражданской ответственности: 1 000 000 долларов США на случай или претензию и 2 000 000 долларов США в совокупности. Форма W-9, сертификаты страхования и ваши анкеты поставщика предоставляются по запросу."
+    - "Vraid Systems Limited (Колорадо) и Vraid Systems Limited Company (Вайоминг и Монтана) застрахованы по общей гражданской ответственности: 1 000 000 долларов США на случай или претензию и 2 000 000 долларов США в совокупности у каждой компании. Форма W-9, сертификаты страхования и ваши анкеты поставщика предоставляются по запросу."
   terms_partners_title: "Поставщики, бригады и эксперты"
-  terms_partners_body: "Мы публикуем, как платим исполнителям: заказы для поставщиков, письменные договоры субподряда для бригад и дневные ставки для независимых экспертов."
+  terms_partners_body: "Мы публикуем, как платим исполнителям: заказы для поставщиков, письменные договоры для бригад и дневные ставки для независимых экспертов."
   terms_partners_link: "Условия для партнеров"
 
   partners_kicker: "Партнерам"
   partners_title: "Работайте с нами."
-  partners_intro: "Vraid заключает договор и несет риск. Работу выполняют специализированные поставщики, местные бригады и независимые эксперты. Вот наши условия для каждого из вас, письменно, до того как вы согласитесь."
+  partners_intro: "В большинстве работ Vraid заключает договор и несет риск, а работу выполняют специализированные поставщики, местные бригады и независимые эксперты. Полевые работы в Колорадо устроены иначе: договор заключает бригада или ее генеральный подрядчик, а мы готовим заявку и документы. Вот наши условия для каждого из вас, письменно, до того как вы согласитесь."
   supply_title: "Поставщики"
   supply_items:
     - "Мы направляем письменный заказ с артикулом, количеством, адресом доставки и сроком. Заказ и есть вся договоренность."
@@ -357,8 +363,9 @@ ru:
   supply_subject: "Каталог поставщика"
   crews_title: "Полевые бригады"
   crews_items:
-    - "Мы находим государственные заказы, готовим заявку, заключаем генеральный договор и ведем документацию, отчетность и заявки на оплату. Вы выполняете полевые работы."
-    - "Каждый объект выполняется по письменному договору субподряда, а не по заказу. В нем до начала работ определяются объем, страхование и сроки оплаты."
+    - "Мы находим заказы, готовим заявку и ведем документацию, отчетность и заявки на оплату. Вы выполняете полевые работы."
+    - "В Вайоминге генеральный договор заключает Vraid Systems Limited Company, а вы работаете по письменному договору субподряда, в котором до начала работ определяются объем, страхование и сроки оплаты."
+    - "В Колорадо договор заключаете вы или ваш генеральный подрядчик, и вы подписываете все, что выходит от вашего имени. Vraid Systems LLC работает на вас как сервис подготовки заявок и документов, по письменному соглашению и за вознаграждение, согласованное до подачи заявки."
     - "Сейчас мы работаем в Колорадо и Вайоминге: снос, расчистка участков и вывоз завалов."
   crews_cta: "Представить бригаду"
   crews_subject: "Знакомство с бригадой"
@@ -387,12 +394,13 @@ ru:
   co_sos: ID Госсекретаря Колорадо
   co_vss: Код поставщика Colorado VSS
   continued_bc: "Перерегистрирована из Британской Колумбии в 2026 году (прежний номер BC1285724)."
+  co_scope: "Только товары, технологии и программное обеспечение. Через эту компанию не заключаются договоры на строительные и иные полевые работы."
   llc_scope: "Только услуги. Эта компания не выполняет строительных и иных физических работ и не продает товары. Восстановлена в 2026 году."
   entity_scope_link: "Что эта компания делает и чего не делает"
   serves_ab: "Товары, данные и ПО для агентств ООН, международных организаций и государственного сектора Канады"
   serves_wy: "Государственный сектор Вайоминга и федеральные закупки США, включая восстановление земель и водосборов"
   serves_mt: "Государственный сектор и университеты Монтаны"
-  serves_co: "Государственный сектор Колорадо, включая восстановление земель и водосборов"
+  serves_co: "Государственный сектор Колорадо: товары, технологии и программное обеспечение"
   serves_co_llc: "Строительные подрядчики, а также владельцы и операторы инфраструктуры, земельных участков и водных систем: подготовка заявок, сметные расчеты, измерения, отчеты и подготовка предложений"
   bids_for: Заказчики
 
