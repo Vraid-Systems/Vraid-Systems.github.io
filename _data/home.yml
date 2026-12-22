@@ -8,13 +8,13 @@ en:
   role_title: "The Work That Comes Back No-Bid."
   role_body: "Large vendors are built for volume. The discontinued part, the four-week data build, and the one-acre clearing job still have to get done. On a public bid they come back empty. On a prime's job they are the scope nobody can staff. That is the work we take, across three work streams, under one model."
   model_title: "The Vraid Model"
-  model_body: "You send what came back no-bid. We price it fixed, deliver it through a vetted network, and carry the risk. You pay after you accept the result. Every stream starts small."
+  model_body: "You send what came back no-bid. We find the right people for it, get you a fixed price, and handle the paperwork. You pay after you accept the result. Every stream starts small."
   table_headers: ["Parameter", "Typical Vendor", "The Vraid Model"]
   table_rows:
     - ["Pricing", "Estimates, surcharges, and change orders", "Firm-fixed-price, delivery included"]
     - ["Payment", "Due on shipment or invoice", "Due after you accept the work"]
     - ["Small or unusual scope", "Often no-bid", "Quoted as written"]
-    - ["Delivery risk", "Passed back to you", "Carried by us"]
+    - ["Delivery risk", "Passed back to you", "Stays with the company you sign with"]
     - ["Getting started", "Full commitment at award", "A small first order, discovery, or site"]
   # Two ways to hire us. English only: the other languages serve direct buyers (UN and Canadian public sector),
   # so the section renders only where hire_paths exists, the same way the "For Primes" nav link works.
@@ -23,12 +23,12 @@ en:
   hire_paths:
     - title: "Direct"
       who: "Public agencies, universities, and international organizations"
-      body: "One contract with one Vraid entity, a firm-fixed price, and payment after you accept the result."
+      body: "One contract, a firm-fixed price, and payment after you accept the result."
       cta: "Send Us What Came Back No-Bid"
       link: "direct"
     - title: "Under your prime contract"
       who: "Prime contractors in Colorado and Wyoming"
-      body: "One subcontract per scope, on your subcontract terms. Certificates of insurance, safety plans, submittals, and reporting are ours. We never bid against a prime we're teamed with on the same solicitation."
+      body: "One subcontract per scope, on your subcontract terms, with one point of contact. Certificates of insurance, submittals, and reporting arrive as one package. We never bid against a prime we're teamed with on the same solicitation."
       cta: "Send Us a Scope"
       link: "primes"
   streams_kicker: "Work streams"
@@ -54,14 +54,14 @@ en:
       image: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1000&auto=format&fit=crop"
       beats:
         - "Demolition, site clearing, and wildfire and disaster debris removal too small for large contractors and too paperwork-heavy for local crews."
-        - "We hold the contract and manage the schedule, submittals, safety plan, and reporting."
-        - "Vetted local crews in Colorado and Wyoming, working under written subcontracts."
+        - "We scope the job, find the crew, prepare the bid, and handle submittals, reporting, and pay applications."
+        - "Local crews in Colorado and Wyoming, each led by its own project manager or general contractor, who signs with you directly."
         - "One site at a fixed price."
   streams_note: ""
   network_kicker: "How it works"
-  network_title: "One contract with us. A vetted network behind it."
+  network_title: "One point of contact. A vetted network behind it."
   network_body:
-    - "Every work stream runs the same way. You contract with one Vraid entity and get one fixed price and one point of accountability. Behind that contract are specialty suppliers, local field crews, and independent experts, each working under written terms."
+    - "Every job comes with one written contract, one fixed price, and one person to call. On goods, data, and software, that person is ours from start to finish. On a field job, our pre-sales lead scopes the work with you, then hands you to the project manager or general contractor who runs the site. Behind them are specialty suppliers, independent experts, and local crews, each working under written terms."
     - "Most firms keep those terms private. We publish them, because the people doing the work should know how they get paid before they say yes, and because a network that gets paid on time is one that shows up."
   network_link: "How we work with suppliers, crews, and experts"
   cases_kicker: "Case notes"
@@ -110,11 +110,11 @@ es:
         - "Construimos sobre las plataformas que usted ya tiene licenciadas cuando es posible y documentamos todo para que usted lo conserve."
         - "Nuestros ingenieros, junto con especialistas independientes en el país cuando el trabajo lo requiere."
         - "Un diagnóstico de tarifa fija y luego un piloto antes de cualquier despliegue."
-  streams_note: "En Colorado y Wyoming, nuestras entidades de EE. UU. también gestionan obras de recuperación de suelos y cuencas: demolición, desbroce de terrenos y retiro de escombros."
+  streams_note: "En Colorado y Wyoming también ponemos a cuadrillas locales en contacto con obras de recuperación de suelos y cuencas: demolición, desbroce de terrenos y retiro de escombros. La cuadrilla o su contratista general firma el contrato, y nosotros preparamos la oferta y la documentación."
   network_kicker: "Cómo funciona"
   network_title: "Un solo contrato con nosotros. Una red verificada detrás."
   network_body:
-    - "Cada línea de trabajo funciona igual. Usted contrata con una entidad de Vraid y obtiene un precio fijo y un solo responsable. Detrás de ese contrato hay proveedores especializados, cuadrillas locales y expertos independientes, cada uno con condiciones por escrito."
+    - "Cada línea de trabajo funciona igual. Usted contrata con una entidad de Vraid y obtiene un precio fijo y un solo responsable. Detrás de ese contrato hay proveedores especializados y expertos independientes, cada uno con condiciones por escrito."
     - "La mayoría de las empresas mantienen esas condiciones en privado. Nosotros las publicamos, porque quien hace el trabajo debe saber cómo se le paga antes de aceptar, y porque una red que cobra a tiempo es una red que cumple."
   network_link: "Cómo trabajamos con proveedores, cuadrillas y expertos"
   cases_kicker: "Casos"
@@ -163,11 +163,11 @@ fr:
         - "Nous construisons sur les plateformes dont vous détenez déjà les licences lorsque c'est possible, et documentons tout pour que vous le conserviez."
         - "Nos ingénieurs, accompagnés de spécialistes indépendants dans le pays lorsque le travail l'exige."
         - "Un cadrage à prix fixe, puis un pilote avant tout déploiement."
-  streams_note: "Au Colorado et au Wyoming, nos entités américaines gèrent aussi des travaux de restauration des terres et des bassins versants : démolition, défrichement de terrains et enlèvement de débris."
+  streams_note: "Au Colorado et au Wyoming, nous mettons aussi des équipes locales en relation avec des travaux de restauration des terres et des bassins versants : démolition, défrichement de terrains et enlèvement de débris. L'équipe ou son entrepreneur général porte le contrat, et nous préparons l'offre et les documents."
   network_kicker: "Notre fonctionnement"
   network_title: "Un seul contrat avec nous. Un réseau vérifié derrière."
   network_body:
-    - "Chaque volet fonctionne de la même façon. Vous contractez avec une seule entité Vraid et obtenez un prix ferme et un seul responsable. Derrière ce contrat, des fournisseurs spécialisés, des équipes de terrain locales et des experts indépendants, chacun sous des conditions écrites."
+    - "Chaque volet fonctionne de la même façon. Vous contractez avec une seule entité Vraid et obtenez un prix ferme et un seul responsable. Derrière ce contrat, des fournisseurs spécialisés et des experts indépendants, chacun sous des conditions écrites."
     - "La plupart des entreprises gardent ces conditions confidentielles. Nous les publions, parce que ceux qui font le travail doivent savoir comment ils seront payés avant de dire oui, et parce qu'un réseau payé à temps est un réseau qui tient ses engagements."
   network_link: "Comment nous travaillons avec fournisseurs, équipes et experts"
   cases_kicker: "Études de cas"
@@ -216,11 +216,11 @@ ru:
         - "По возможности строим на платформах, на которые у вас уже есть лицензии, и документируем все, что остается у вас."
         - "Наши инженеры и, где нужно, независимые местные специалисты."
         - "Диагностика по фиксированной цене, затем пилот до полного внедрения."
-  streams_note: "В Колорадо и Вайоминге наши американские юрлица также ведут работы по восстановлению земель и водосборов: снос, расчистка участков и вывоз завалов."
+  streams_note: "В Колорадо и Вайоминге мы также подбираем местные бригады для работ по восстановлению земель и водосборов: снос, расчистка участков и вывоз завалов. Договор заключает бригада или ее генеральный подрядчик, а мы готовим заявку и документы."
   network_kicker: "Как это работает"
   network_title: "Один договор с нами. Проверенная сеть за ним."
   network_body:
-    - "Все направления работают одинаково. Вы заключаете договор с одним юрлицом Vraid и получаете одну фиксированную цену и одного ответственного. За этим договором стоят специализированные поставщики, местные бригады и независимые эксперты, каждый на письменных условиях."
+    - "Все направления работают одинаково. Вы заключаете договор с одним юрлицом Vraid и получаете одну фиксированную цену и одного ответственного. За этим договором стоят специализированные поставщики и независимые эксперты, каждый на письменных условиях."
     - "Большинство компаний держат эти условия в тайне. Мы их публикуем, потому что исполнители должны знать, как им заплатят, до того как согласятся, и потому что сеть, которой платят вовремя, выполняет обещанное."
   network_link: "Как мы работаем с поставщиками, бригадами и экспертами"
   cases_kicker: "Примеры"

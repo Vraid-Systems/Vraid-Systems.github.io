@@ -14,6 +14,9 @@
 - `_data/i18n.yml`: shared UI strings (nav, CTA, buyer terms, partner terms, entity labels, month names) per language.
 - `_data/entities.yml`: contracting entities shown on the site and in the JSON-LD.
   Only public-record identifiers go here. Never add EINs, insurance policy numbers, or bank details.
+  An entity may set `page_ref` to the `ref` of a page about it; its card then links to that page.
+  Vraid Systems LLC (`co_llc`) is services only: it has its own page (`en/vraid-systems-llc.md`,
+  `ref: llc`), and it stays out of `states` in `_data/primes.yml` and out of the capabilities statement.
 - `_includes/`: home, partners, nav, terms, and entity sections shared by all languages.
 
 ## Languages and translations
@@ -49,6 +52,19 @@ and add a home page (`<lang>.html` with `ref: home`).
 - `en/primes.html` (`ref: primes`) includes `_includes/primes.html`; its copy lives in `_data/primes.yml`.
   It is English only and shows only the Colorado and Wyoming entities (`states:`). The "For Primes"
   nav link appears only in languages that have a `ref: primes` page.
+- Field scopes (demolition, clearing, excavation, debris) are never signed by a Vraid Systems
+  company. The Colorado and Wyoming companies (`co`, `wy`) are goods, technology and software only:
+  neither is set up to act as contractor of record. The crew or its general contractor holds the
+  contract and Vraid Systems LLC (`co_llc`) does the bid and paperwork. For the same reason the site
+  preparation codes (NAICS 238910, ISIC 4312, NACE 43.12) are not listed.
+  `holds_rows` and `entity_scopes` in `_data/primes.yml`, `no_field_scope` in `_data/i18n.yml`, the crew
+  terms (`crews_items`) and the capabilities statement all say this. Change them together, and only
+  after the entity's insurance and operating agreement cover the new work.
+- On the home page, say who signs field work once, in the Land & Watershed Recovery card, and keep the
+  hero and "The Vraid Model" free of exceptions by writing claims that hold for every stream. The
+  formal line is `separate_companies` in `_data/i18n.yml` (footer, every page).
+- Insurance sentences name the companies they cover. Do not write "each US entity": Vraid Systems
+  LLC is insured separately for its own services.
 - `assets/vraid-systems-capabilities.pdf` is built from `_capabilities/statement.html` (one page,
   US Letter). Jekyll skips `_capabilities/`, so the source is never published. After editing it, run
   `npm run build:capabilities` (needs Google Chrome) and commit the PDF. Keep its scopes in step with

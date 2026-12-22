@@ -1,11 +1,26 @@
 # Prime contractor page copy, keyed by language. Rendered by _includes/primes.html.
 # English only for now: this page is for US prime contractors in Colorado and Wyoming.
 # Keep scopes in step with the capabilities statement (_capabilities/statement.html).
+# Field scopes: no Vraid Systems company signs them. The crew or its general contractor holds the
+# subcontract (holds_rows). The Colorado and Wyoming companies are supply and systems only.
 en:
   kicker: "For prime contractors"
   title: "Send us the scope your crews can't staff."
-  intro: "Vraid Systems works as a subcontractor and supplier to prime contractors in Colorado and Wyoming. We take the small, awkward, paperwork-heavy scopes, deliver them through vetted local crews and suppliers under written subcontracts, and handle the paperwork on our side."
+  intro: "Vraid Systems supplies prime contractors in Colorado and Wyoming with hardware and software, and brings them local crews for field work. We take the small, awkward, paperwork-heavy scopes. You get one written subcontract per scope and a complete paperwork package."
   states: ["co", "wy"]
+  # One line per entity card on this page, keyed like `states`.
+  entity_scopes:
+    co: "Supply and systems scopes only. No field scopes."
+    wy: "Supply and systems scopes only. No field scopes."
+  holds_kicker: "Who signs"
+  holds_title: "Who holds your subcontract."
+  holds_rows:
+    - scope: "Supply and systems, Colorado and Wyoming"
+      holder: "The Vraid Systems company for that state, listed under Company data."
+    - scope: "Field scopes, Colorado and Wyoming"
+      holder: "The crew or its general contractor. They sign your subcontract and provide the certificate of insurance, so your contract is with the company doing the work. Vraid Systems LLC prepares their bid, submittals, pay applications, and closeout paperwork, and they pay its fee. No Vraid Systems company is the contractor on field work. You run your own prequalification and decide whom to hire."
+      page_ref: llc
+      link_text: "What Vraid Systems LLC does and does not do"
   scopes_kicker: "Scopes"
   scopes:
     - title: "Utility wildfire support"
@@ -23,20 +38,20 @@ en:
         - "AV, network, and IT hardware, including brand-specific and hard-to-source items, shipped direct to site."
         - "Field reporting, inspection, and notification tracking, built on platforms you already license."
   how_kicker: "Working with us"
-  how_title: "One subcontract. The paperwork is ours."
+  how_title: "One subcontract per scope. We handle the paperwork."
   how_items:
     - "One point of contact and one written subcontract per scope."
     - "We never bid against a prime we're teamed with on the same solicitation."
     - "A fixed price per scope. Small scopes are quoted as written."
-    - "Certificates of insurance, W-9s, safety plans, submittals, and daily reporting, handled by us."
-    - "Local crews in Colorado and Wyoming, working under our published partner terms."
+    - "Certificates of insurance, W-9s, safety plans, submittals, and daily reporting arrive as one package. On field scopes they come from the crew or general contractor that signs your subcontract, prepared with our help."
+    - "Local crews in Colorado and Wyoming from our partner network."
   partners_link: "Read our partner terms"
   facts_kicker: "Company data"
   facts_title: "For your prequalification file."
   insurance_label: "Insurance"
-  insurance_value: "Commercial general liability of $1,000,000 per occurrence or claim and $2,000,000 aggregate, per entity. Certificates on request."
+  insurance_value: "Each company listed here carries commercial general liability of $1,000,000 per occurrence or claim and $2,000,000 aggregate. Certificates on request. On field scopes the certificate comes from the crew or general contractor that holds your subcontract."
   naics_label: "NAICS"
-  naics_value: "238910, 423490, 541512"
+  naics_value: "423490, 541512"
   capabilities_label: "Capabilities statement"
   capabilities_link: "Download the one-page PDF"
   cta: "Send Us a Scope"
